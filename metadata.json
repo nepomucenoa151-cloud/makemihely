@@ -1,0 +1,6 @@
+{
+  "name": "Michelly Felix Beauty",
+  "description": "Especialista em extensão de cílios, design de sobrancelhas e maquiagem profissional no Centro de Araras-SP. Beleza com propósito e delicadeza.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
