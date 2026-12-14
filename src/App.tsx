@@ -112,7 +112,7 @@ export default function App() {
               </p>
 
               <h1
-                className="mt-4 max-w-2xl font-serif font-semibold tracking-tight text-[#1C1917] text-balance"
+                className="mt-4 max-w-2xl font-serif font-semibold tracking-tight text-[#DC2626] text-balance"
                 style={{
                   fontSize: 'clamp(2.35rem, 4.3vw, 3.85rem)',
                   lineHeight: 1.07,
